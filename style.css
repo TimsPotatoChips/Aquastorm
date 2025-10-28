@@ -1,0 +1,723 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'LiHei Pro';
+    src: local('LiHei Pro'), local('LiHeiPro'), local('Heiti TC'), local('PingFang TC');
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #0F2848;
+    overflow-x: hidden;
+}
+
+/* .logo, 
+.nav-links a, 
+.book-btn, 
+.main-text, 
+.tagline, 
+.stat-card, 
+.car-image {
+  opacity: 0;
+  transform: translateY(20px);
+} */
+
+
+.heading{
+    width: 100vw;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Gradient orbs */
+.heading .gradient-orb-1 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 600px;
+    height: 600px;
+    background: #FF7E7E;
+    border-radius: 50%;
+    opacity: 0.75;
+    filter: blur(150px);
+    z-index: 1;
+    transform: translateX(40%) translateY(-30%);
+}
+
+.heading .gradient-orb-2 {
+    position: absolute;
+    top: 0;
+    right: 20%;
+    width: 500px;
+    height: 500px;
+    background: #A4C9F9;
+    border-radius: 50%;
+    opacity: 0.6;
+    filter: blur(150px);
+    z-index: 1;
+}
+
+/* Navigation */
+nav {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 10vw;
+}
+
+.logo {
+    font-family: 'Lora';
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.nav-links a {
+    font-family: 'LiHei Pro', sans-serif;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.book-btn {
+    font-family: 'LiHei Pro', sans-serif;
+    padding: 20px 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: translateY(30px);
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content */
+.main-content {
+    position: relative;
+    z-index: 10;
+    padding: 0px 10vw;
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    margin-top: 50px;
+}
+
+.left-section {
+    flex: 1;
+}
+
+.main-text {
+    font-family: 'Lora', serif;
+    color: white;
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    font-family: 'LiHei Pro', sans-serif;
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.right-section {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.stat-card {
+    backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.stat-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.stat-number {
+    font-family: 'Lora', serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.stat-label {
+    font-family: 'LiHei Pro', sans-serif;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 18px;
+}
+
+.car-section{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.car-image {
+    width: 1200px;
+    margin-top: 100px;
+    transform: translateX(15%);
+}
+
+.about{
+    padding: 200px 0 0 0;
+}
+
+.about-text{
+    margin-bottom: 100px;
+    padding: 0px 10vw;
+}
+
+.about-text h2{
+    color: #A4C9F9;
+    font-family: "LiHei Pro";
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.about-text h1{
+    font-size: 60px;
+    color: white;
+    margin-bottom: 50px;
+    font-family: "Lora";
+    font-weight: 600;
+    width: 800px;
+}
+
+.about-text p{
+    font-size: 22px;
+    color: white;
+    width: 800px;
+    margin-left: 150px;
+    font-family: "LiHei Pro";
+    font-weight: light;
+    line-height: 40px;
+}
+
+.about-image-section{
+    position: relative;
+    width: 100vw;
+}
+
+.overlay{
+    width: 100%;
+    background: linear-gradient(180deg,rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 90%);
+    height: 800px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.about-image{
+    width: 100%;
+    height: 800px;
+    background-image: url("about.png");
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-image-text{
+    font-size: 200px;
+    color: #A4C9F9;
+    font-family: "Lora";
+    font-weight: 600;
+    text-align: center;
+    position: absolute;
+    top: 650px;
+    left: 50%;
+    transform: translateX(-50%);
+    line-height: 250px;
+    width: 100vw;
+}
+
+.prices{
+    background: black;
+    width: 100vw;
+    padding-top: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: -1;
+    padding-bottom: 500px;
+}
+
+.price{
+    width: 800px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 60px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    color: white;
+    margin-bottom: 50px;
+    z-index: 6;
+}
+
+.price-info{
+    padding-bottom: 30px;
+    border-bottom: 1px solid white;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.price-info h2{
+    font-size: 40px;
+    font-family: "LiHei Pro";
+    margin-bottom: 10px;
+}
+
+.price-info h3{
+    font-size: 25px;
+    font-family: "LiHei Pro";
+    color: #DCDCDC;
+    margin-bottom: 30px;
+}
+
+.price-info h4{
+    font-size: 50px;
+    color: white;
+    font-family: "Lora";
+    font-weight: 600;
+}
+
+.price-perks{
+    display: flex;
+    flex-direction: column;
+}
+
+.row{
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.row p{
+    font-size: 18px;
+    font-family: "LiHei Pro";
+}
+
+.price-overlay{
+    height: 500px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    background: linear-gradient(180deg,rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 90%);
+    z-index: 5;
+}
+
+.price-background{
+    position: absolute;
+    top: 900px;
+    left: 0;
+    width: 100vw;
+    background-image: url("background.jpeg");
+    filter: blur(100px);
+    height: 100%;
+    background-size: cover;
+    background-repeat: none;
+}
+
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 900px;
+    background: black;
+    position: relative;
+}
+
+.contact h1{
+    font-size: 80px;
+    color: white;
+    font-family: "LiHei Pro";
+    margin-bottom: 40px;
+}
+
+.contact a{
+    font-size: 35px;
+    color: white;
+    font-family: "LiHei Pro";
+    margin-bottom: 20px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.contact a:hover{
+    filter:brightness(120%);
+}
+
+.contact h1, .contact a{
+    z-index: 2;
+}
+
+.contact .gradient-orb-1 {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    width: 500px;
+    height: 500px;
+    background: #FF7E7E;
+    border-radius: 50%;
+    opacity: 0.75;
+    filter: blur(150px);
+    z-index: 1;
+    transform: translateX(-20%) translateY(-60%);
+}
+
+.contact .gradient-orb-2 {
+    position: absolute;
+    top: 55%;
+    left: 70%;
+    width: 400px;
+    height: 400px;
+    background: #A4C9F9;
+    border-radius: 50%;
+    opacity: 0.6;
+    filter: blur(150px);
+    transform: translateX(-20%) translateY(-60%);
+    z-index: 1;
+}
+
+.footer{
+    background: black;
+    text-align: center;
+    color: #494949;
+    font-size: 15px;
+    font-family: "LiHei Pro";
+    padding: 0px 0px 30px 0px;
+}
+
+/* -------------------- MEDIA QUERIES -------------------- */
+
+/* Large tablets and smaller laptops (max-width: 1200px) */
+@media (max-width: 1200px) {
+    .main-text {
+      font-size: 60px;
+    }
+    .about-text h1 {
+      width: 100%;
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+    .about-text p {
+      width: 90%;
+      margin-left: 0;
+      font-size: 20px;
+    }
+
+    .about-image-text{
+        font-size: 160px;
+    }
+
+    .prices{
+        padding-top: 800px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+  }
+  
+  /* Tablets (max-width: 900px) */
+  @media (max-width: 910px) {
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .car-image{
+        transform: translateX(0%);
+    }
+
+    .nav-links {
+      gap: 1.5rem;
+    }
+    
+    .main-text {
+      font-size: 55px;
+    }
+    .tagline {
+      font-size: 18px;
+    }
+
+    .about-text h1 {
+      font-size: 45px;
+    }
+    .about-text p {
+      font-size: 18px;
+    }
+    .about-image-text {
+      font-size: 120px;
+      top: 550px;
+      line-height: 160px;
+    }
+
+    .prices{
+        padding-top: 300px;
+        padding-bottom: 200px;
+    }
+
+    .price{
+        width: 90%;
+    }
+
+    .price-info h2 {
+      font-size: 32px;
+    }
+    .price-info h3 {
+      font-size: 22px;
+    }
+    .price-info h4 {
+      font-size: 40px;
+    }
+
+    .contact h1{
+        font-size: 60px;
+    }
+  }
+  
+  @media(max-width: 750px){
+    .about-image-text{
+        font-size: 80px;
+        line-height: 90px;
+    }
+
+    .contact a{
+        font-size: 25px;
+    }
+  }
+
+  /* Phones (max-width: 600px) */
+  @media (max-width: 600px) {
+    .car-image{
+        transform: translateX(-2%);
+    }
+    .logo {
+      font-size: 26px;
+    }
+    .nav-links {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .book-btn {
+      padding: 15px 25px;
+      font-size: 15px;
+    }
+    .main-text {
+      font-size: 45px;
+    }
+    .tagline {
+      font-size: 16px;
+    }
+    .stat-card {
+      padding: 20px;
+    }
+    .stat-number {
+      font-size: 30px;
+    }
+    .stat-label {
+      font-size: 16px;
+    }
+    .about-text h2 {
+      font-size: 16px;
+    }
+    .about-text h1 {
+      font-size: 36px;
+    }
+    .about-text p {
+      font-size: 16px;
+      width: 100%;
+      line-height: 30px;
+    }
+    .about-image-text {
+      font-size: 75px;
+      top: 500px;
+      line-height: 80px;
+    }
+
+    .prices{
+        padding-top: 150px;
+    }
+
+    .price-info h2 {
+      font-size: 24px;
+    }
+    .price-info h3 {
+      font-size: 16px;
+    }
+    .price-info h4 {
+      font-size: 28px;
+    }
+    .row p {
+      font-size: 14px;
+    }
+    .contact h1 {
+      font-size: 50px;
+      text-align: center;
+    }
+    .contact a {
+      font-size: 25px;
+    }
+  }
+
+  @media(max-width: 550px){
+    .contact h1{
+        font-size: 40px;
+    }
+
+    .contact a{
+        font-size: 18px;
+    }
+
+    .right-section {
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+
+    .stat-card{
+        padding: 30px;
+    }
+
+    .row p{
+        font-size: 14px;
+    }
+  }
+  
+  /* Small phones (max-width: 400px) */
+  @media (max-width: 450px) {
+    .car-image{
+        display: none;
+    }
+
+
+    nav {
+      padding: 20px 6vw;
+    }
+    .logo {
+      font-size: 22px;
+    }
+    .main-text {
+      font-size: 35px;
+    }
+    .tagline {
+      font-size: 14px;
+    }
+    .about-text h1 {
+      font-size: 28px;
+    }
+    .about-image-text {
+      font-size: 55px;
+      top: 450px;
+      line-height: 90px;
+    }
+
+    .price{
+        padding: 40px;
+    }
+    
+    .price-info h2 {
+      font-size: 20px;
+    }
+    .price-info h4 {
+      font-size: 24px;
+    }
+
+    .row p{
+        font-size: 12px;
+    }
+    .contact h1 {
+      font-size: 38px;
+    }
+    .contact a {
+      font-size: 16px;
+    }
+    .footer h2 {
+      font-size: 13px;
+    }
+  }
+  
+  /* Very small screens (down to ~300px) */
+  @media (max-width: 330px) {
+    .main-text {
+      font-size: 28px;
+    }
+    .tagline {
+      font-size: 12px;
+    }
+    .about-text h1 {
+      font-size: 24px;
+    }
+    .about-text p {
+      font-size: 14px;
+    }
+    .about-image-text {
+      font-size: 45px;
+    }
+
+    .row p{
+        font-size: 10px;
+    }
+
+    .contact h1 {
+      font-size: 25px;
+    }
+    .contact a {
+      font-size: 12px;
+    }
+  }
+  
